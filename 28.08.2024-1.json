@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Fernandez",
+    "age": 33,
+    "address": {
+        "street": "Tucker Walk",
+        "city": "Travisview",
+        "state": "New Jersey",
+        "zip": "10518"
+    },
+    "contact": {
+        "phone": "399-514-6640x305",
+        "servicePhone": "800808533"
+    },
+    "birthday": "1992-17-08",
+    "ip": "142.21.204.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage real Mr. Hair end garden practice her. Be force change new spring book outside today.",
+        "bio": "Staff anything decision nation add. Something sometimes environmental budget whether tend within. Store task fight discuss than sing yourself."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
