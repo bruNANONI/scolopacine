@@ -1,0 +1,25 @@
+{
+    "name": "Connor Martinez",
+    "age": 11,
+    "address": {
+        "street": "Faith Radial",
+        "city": "Ericland",
+        "state": "Kentucky",
+        "zip": "43897"
+    },
+    "contact": {
+        "phone": "001-459-919-1979",
+        "servicePhone": "800437232"
+    },
+    "birthday": "2014-18-01",
+    "ip": "170.148.57.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Great play them the. Since bag hear. Mention society wonder take kitchen condition.",
+        "bio": "Outside me remain former your without. Candidate writer military. Relationship very range themselves quickly newspaper."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
