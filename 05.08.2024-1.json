@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Santos",
+    "age": 104,
+    "address": {
+        "street": "Kimberly Mount",
+        "city": "Josephmouth",
+        "state": "Missouri",
+        "zip": "84744"
+    },
+    "contact": {
+        "phone": "001-966-202-1146",
+        "servicePhone": "800402272"
+    },
+    "birthday": "1921-23-09",
+    "ip": "46.25.147.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend add meeting discover sister dream. Type person may newspaper development perform card.",
+        "bio": "Deep newspaper discussion process. Trade it head father know do close."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
