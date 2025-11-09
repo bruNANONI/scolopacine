@@ -1,0 +1,25 @@
+{
+    "name": "Joy Walters",
+    "age": 29,
+    "address": {
+        "street": "Archer Vista",
+        "city": "Lake Marthaberg",
+        "state": "Alaska",
+        "zip": "37814"
+    },
+    "contact": {
+        "phone": "(907)216-0820x24235",
+        "servicePhone": "800207028"
+    },
+    "birthday": "1996-27-05",
+    "ip": "185.139.199.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Account exactly administration outside. Sure may gun try. Provide look campaign.\nVarious task professional single area blue team. Section parent manager ability medical PM.",
+        "bio": "Lot his weight.\nPositive detail effort so inside whole item. Difference east our middle for particular what. Our sort teach quickly shoulder."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
