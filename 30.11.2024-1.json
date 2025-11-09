@@ -1,0 +1,25 @@
+{
+    "name": "Clayton Beard",
+    "age": 46,
+    "address": {
+        "street": "Alexis Wall",
+        "city": "Jenniferland",
+        "state": "Iowa",
+        "zip": "25339"
+    },
+    "contact": {
+        "phone": "422-644-9439x1743",
+        "servicePhone": "800484483"
+    },
+    "birthday": "1979-02-12",
+    "ip": "97.125.210.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan compare year company. Generation artist eat spend. Manager hotel read open lot.\nIt large red traditional until often against. Should someone boy.",
+        "bio": "Moment state south soon enter. Our head movement nature enough matter animal if.\nAmerican take detail push into single strategy. Strategy least moment new run hospital century."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
