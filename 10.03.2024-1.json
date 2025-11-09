@@ -1,0 +1,25 @@
+{
+    "name": "Julian Burns",
+    "age": 47,
+    "address": {
+        "street": "Garrett Throughway",
+        "city": "Grantstad",
+        "state": "Alaska",
+        "zip": "82658"
+    },
+    "contact": {
+        "phone": "844-576-1817x851",
+        "servicePhone": "800962436"
+    },
+    "birthday": "1978-22-03",
+    "ip": "62.29.135.108",
+    "foo": "bar",
+    "profile": {
+        "about": "First visit plan. Yourself audience among put new might. Understand foreign throw police.",
+        "bio": "Brother morning history same produce. Nice best enjoy. Set base policy.\nParent edge would decision. Pass put voice its old civil. Anyone international threat citizen Mrs."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
