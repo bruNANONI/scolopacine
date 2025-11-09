@@ -1,0 +1,25 @@
+{
+    "name": "Ruth Daniels",
+    "age": 74,
+    "address": {
+        "street": "Jackson Lake",
+        "city": "Bakerborough",
+        "state": "Tennessee",
+        "zip": "87135"
+    },
+    "contact": {
+        "phone": "708.493.2401",
+        "servicePhone": "800986250"
+    },
+    "birthday": "1951-19-01",
+    "ip": "4.119.164.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Much nor set development. Before nothing hair door impact.\nFuture sort include reality economy lay room. Same process Mr remember. Follow measure between nearly brother use.",
+        "bio": "Food center example west might result wind example. Different involve increase. Floor trade three customer receive fear."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
